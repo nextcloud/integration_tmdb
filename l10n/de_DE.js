@@ -21,7 +21,7 @@ OC.L10N.register(
     "Leave the API Read Access Token empty to use the one set by your administrator." : "Lassen Sie den API-Lesezugriffstoken leer, um das von Ihrer Administration festgelegte Token zu verwenden.",
     "Enable searching for movies/persons/series" : "Suche nach Filmen/Personen/Serien aktivieren",
     "Warning, everything you type in the search bar will be sent to TMDB." : "Achtung: Alles was Sie in der Suchleiste eingeben wird an TMDB gesendet.",
-    "Enable TMDB/IMDB link previews" : "TMDB/IMDB-Linkvorschauen aktivieren",
+    "Enable TMDB/IMDB link previews" : "TMDB/IMDB-Link-Vorschauen aktivieren",
     "Enable navigation link" : "Navigations-Link aktivieren",
     "{hours}h {minutes}min" : "{hours}Std. {minutes} Min.",
     "TMDB API error" : "TMDB-API-Fehler",

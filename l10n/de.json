@@ -19,7 +19,7 @@
     "Leave the API Read Access Token empty to use the one set by your administrator." : "Lasse den API-Lesezugriffstoken leer, um das von deiner Administration festgelegte Token zu verwenden.",
     "Enable searching for movies/persons/series" : "Suche nach Filmen/Personen/Serien aktivieren",
     "Warning, everything you type in the search bar will be sent to TMDB." : "Achtung: Alles was du in der Suchleiste eingibst wird an TMDB gesendet.",
-    "Enable TMDB/IMDB link previews" : "TMDB/IMDB-Linkvorschauen aktivieren",
+    "Enable TMDB/IMDB link previews" : "TMDB/IMDB-Link-Vorschauen aktivieren",
     "Enable navigation link" : "Navigations-Link aktivieren",
     "{hours}h {minutes}min" : "{hours}Std. {minutes} Min.",
     "TMDB API error" : "TMDB-API-Fehler",
