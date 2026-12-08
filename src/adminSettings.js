@@ -12,6 +12,8 @@
 import { createApp } from 'vue'
 import AdminSettings from './components/AdminSettings.vue'
 
+import '@nextcloud/dialogs/style.css'
+
 const app = createApp(AdminSettings)
 app.mixin({ methods: { t, n } })
 app.mount('#tmdb_prefs')
