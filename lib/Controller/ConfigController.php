@@ -13,11 +13,13 @@
 namespace OCA\Tmdb\Controller;
 
 use OCA\Tmdb\AppInfo\Application;
+use OCA\Tmdb\AuditLog\Operation;
 use OCP\AppFramework\Controller;
 use OCP\AppFramework\Http;
 use OCP\AppFramework\Http\Attribute\NoAdminRequired;
 use OCP\AppFramework\Http\Attribute\PasswordConfirmationRequired;
 use OCP\AppFramework\Http\DataResponse;
+use OCP\EventDispatcher\IEventDispatcher;
 use OCP\IAppConfig;
 use OCP\IConfig;
 use OCP\IRequest;
@@ -33,6 +35,7 @@ class ConfigController extends Controller {
 		private IConfig $config,
 		private ICrypto $crypto,
 		private ?string $userId,
+		private IEventDispatcher $eventDispatcher,
 	) {
 		parent::__construct($appName, $request);
 	}
@@ -67,6 +70,12 @@ class ConfigController extends Controller {
 			}
 			$this->config->setUserValue($this->userId, Application::APP_ID, $key, $value);
 		}
+		if ($values !== []) {
+			$this->eventDispatcher->dispatchTyped(Operation::UserApiKeyUpdated->event('TMDB API key settings of user %s were changed: %s', [
+				'userId' => $this->userId,
+				'changedKeys' => implode(', ', array_keys($values)),
+			]));
+		}
 		return new DataResponse('');
 	}
 
@@ -81,6 +90,11 @@ class ConfigController extends Controller {
 				$value = $this->crypto->encrypt($value);
 			}
 			$this->appConfig->setValueString(Application::APP_ID, $key, $value, lazy: true);
+		}
+		if ($values !== []) {
+			$this->eventDispatcher->dispatchTyped(Operation::AdminApiKeyUpdated->event('TMDB admin API key settings were changed: %s', [
+				'changedKeys' => implode(', ', array_keys($values)),
+			]));
 		}
 		return new DataResponse('');
 	}
