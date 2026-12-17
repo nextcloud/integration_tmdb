@@ -8,6 +8,15 @@ This app adds a search provider for movies, persons and TV series as well as a r
 
 There is a "Connected accounts" **admin** settings section to manage your API keys.
 
+## Audit log
+
+When the `admin_audit` app is enabled, these actions are written to the audit log. API keys are never logged, only the names of the changed settings.
+
+| Operation | Logged when |
+|---|---|
+| `integration_tmdb.admin_api_key.updated` | An admin sets, changes or removes the instance-wide TMDB API keys |
+| `integration_tmdb.user_api_key.updated` | A user sets, changes or removes their own TMDB API keys |
+
 ## 🛠️ State of maintenance
 
 While there are some things that could be done to further improve this app, the app is currently maintained with **limited effort**. This means:
