@@ -6,6 +6,21 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [4.0.0] - 2026-12-17
+
+### Breaking changes
+
+- Drop support for Nextcloud 32 [#110](https://github.com/nextcloud/integration_tmdb/pull/110) @lukasdotcom
+
+### Added
+
+- Log admin and user API key changes to the admin audit log [#111](https://github.com/nextcloud/integration_tmdb/pull/111) @AndyScherzinger
+
+### Changed
+
+- Add support for Nextcloud 36, update npm and composer dependencies, and update CI workflows [#110](https://github.com/nextcloud/integration_tmdb/pull/110) @lukasdotcom
+- Add release relay CI job [#106](https://github.com/nextcloud/integration_tmdb/pull/106) @AndyScherzinger
+
 ## 3.2.0 – 2026-07-15
 
 ### Changed

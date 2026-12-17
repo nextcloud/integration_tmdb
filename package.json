@@ -1,6 +1,6 @@
 {
   "name": "integration_tmdb",
-  "version": "0.0.1",
+  "version": "4.0.0",
   "description": "TMDB integration",
   "main": "index.js",
   "directories": {
