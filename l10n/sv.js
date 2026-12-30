@@ -7,7 +7,7 @@ OC.L10N.register(
     "Bad credentials" : "Ogiltiga inloggningsuppgifter",
     "Bad HTTP method" : "Felaktig HTTP-metod",
     "Connected accounts" : "Anslutna konton",
-    "The Movie Database integration" : "The Movie Database-integrering",
+    "The Movie Database integration" : "Integrering med The Movie Database",
     "Integration of The Movie Database" : "Integrering av The Movie Database",
     "TMDB integration provides a smart picker provider to search for movies, series or actors and link previews for them." : "TMDB-integreringen tillhandahåller en leverantör för snabbväljaren för att söka efter filmer, serier och skådespelare samt förhandsvisa länkar till dem.",
     "TMDB options saved" : "TMDB-inställningarna har sparats",
