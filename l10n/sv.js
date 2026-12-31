@@ -34,7 +34,7 @@ OC.L10N.register(
     "Known for {profession}" : "Känd för {profession}",
     "{nb} episodes" : "{nb} avsnitt",
     "{nb} seasons" : "{nb} säsonger",
-    "First air date: {date}" : "Första sändningsdatum: {date}",
-    "Last air date: {date}" : "Sista sändningsdatum: {date}"
+    "First air date: {date}" : "Första sändningsdatumet: {date}",
+    "Last air date: {date}" : "Senaste sändningsdatumet: {date}"
 },
 "nplurals=2; plural=(n != 1);");
